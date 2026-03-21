@@ -1,2 +1,3 @@
-# modern-health-tracker-bk6g
-Automated issue comment bot repository
+# Modern Health Tracker Bk6G
+
+Automated issue comment bot repository.
